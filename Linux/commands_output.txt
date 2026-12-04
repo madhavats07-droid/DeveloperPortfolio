@@ -1,0 +1,58 @@
+total 76
+drwxr-x--- 11 madhavvats007 madhavvats007 4096 Dec  4 12:26 .
+drwxr-xr-x  3 root          root          4096 Oct  5 16:12 ..
+-rw-------  1 madhavvats007 madhavvats007 1675 Dec  4 12:09 .bash_history
+-rw-r--r--  1 madhavvats007 madhavvats007  220 Oct  5 16:12 .bash_logout
+-rw-r--r--  1 madhavvats007 madhavvats007 3771 Oct  5 16:12 .bashrc
+drwxr-x---  4 madhavvats007 madhavvats007 4096 Oct  5 16:12 .cache
+drwxr-x---  3 madhavvats007 madhavvats007 4096 Oct  5 16:12 .config
+-rw-r--r--  1 madhavvats007 madhavvats007   87 Dec  3 17:16 .gitconfig
+-rw-------  1 madhavvats007 madhavvats007   20 Dec  3 17:55 .lesshst
+drwx------  3 madhavvats007 madhavvats007 4096 Dec  4 12:26 .local
+-rw-rw-r--  1 madhavvats007 madhavvats007    0 Dec  4 12:05 .motd_shown
+-rw-r--r--  1 madhavvats007 madhavvats007  807 Oct  5 16:12 .profile
+drwxr-xr-x  8 madhavvats007 madhavvats007 4096 Dec  4 12:08 DeveloperPortfolio
+-rw-r--r--  1 madhavvats007 madhavvats007   17 Oct 29 08:05 Stark.txt
+drwxr-xr-x  3 madhavvats007 madhavvats007 4096 Dec  3 17:21 cse103_lab
+drwxr-xr-x  2 madhavvats007 madhavvats007 4096 Oct 29 08:01 dataScience
+drwxr-xr-x  2 madhavvats007 madhavvats007 4096 Oct  8 08:10 datascience
+-rw-r--r--  1 madhavvats007 madhavvats007   23 Oct  8 08:14 file.txt
+-rw-r--r--  1 madhavvats007 madhavvats007    0 Oct  8 08:14 file2.txt
+-rw-r--r--  1 madhavvats007 madhavvats007    0 Oct  8 08:14 file3.txt
+drwxr-xr-x  2 madhavvats007 madhavvats007 4096 Oct 29 08:04 myfile
+drwxr-xr-x  6 madhavvats007 madhavvats007 4096 Oct  5 16:16 open
+-rw-r--r--  1 madhavvats007 madhavvats007    0 Oct 29 08:03 stark.txt
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.3  24200 15464 ?        Ss   12:05   0:01 /sbin/init
+root           2  0.0  0.0   3820  2524 hvc0     Sl+  12:05   0:00 /init
+root           3  0.0  0.0   3680  2224 hvc0     S+   12:05   0:00 init-watcher
+root           8  0.0  0.0   3852  2448 hvc0     Sl+  12:05   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          51  0.0  0.4  50648 17684 ?        S<s  12:05   0:00 /usr/lib/systemd/systemd-journald
+systemd+      83  0.0  0.3  22416 14520 ?        Ss   12:05   0:00 /usr/lib/systemd/systemd-resolved
+root          89  0.0  0.3  34740 11976 ?        Ss   12:05   0:01 /usr/lib/systemd/systemd-udevd
+root         113  0.0  0.0   2888  1952 ?        Ss   12:05   0:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
+root         114  0.0  0.0   4472  3136 ?        Ss   12:05   0:00 /usr/sbin/cron -f -P
+Filesystem      Size  Used Avail Use% Mounted on
+none            1.9G     0  1.9G   0% /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2
+/dev/sdb         97M   97M     0 100% /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2
+none            1.9G  4.0K  1.9G   1% /mnt/wsl
+drivers         116G   75G   42G  65% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.4G  955G   1% /
+none            1.9G   40K  1.9G   1% /mnt/wslg
+none            1.9G     0  1.9G   0% /usr/lib/wsl/lib
+rootfs          1.9G  3.4M  1.9G   1% /init
+none            1.9G  524K  1.9G   1% /run
+none            1.9G     0  1.9G   0% /run/lock
+none            1.9G     0  1.9G   0% /run/shm
+none            1.9G   80K  1.9G   1% /mnt/wslg/versions.txt
+none            1.9G   80K  1.9G   1% /mnt/wslg/doc
+C:\             116G   75G   42G  65% /mnt/c
+D:\             360G  1.3G  359G   1% /mnt/d
+tmpfs           1.9G     0  1.9G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           383M   12K  383M   1% /run/user/1000
+               total        used        free      shared  buff/cache   available
+Mem:           3.7Gi       504Mi       3.2Gi       4.1Mi       211Mi       3.2Gi
+Swap:          1.0Gi          0B       1.0Gi
